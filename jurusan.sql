@@ -16,9 +16,8 @@
 
 
 -- Dumping database structure for jurusan
-DROP DATABASE IF EXISTS `jurusan`;
-CREATE DATABASE IF NOT EXISTS `jurusan` /*!40100 DEFAULT CHARACTER SET utf8mb3 COLLATE utf8mb3_turkish_ci */ /*!80016 DEFAULT ENCRYPTION='N' */;
-USE `jurusan`;
+CREATE DATABASE IF NOT EXISTS `jurusan_tiara`;
+USE `jurusan_tiara`;
 
 -- Dumping structure for table jurusan.tbl_guru
 DROP TABLE IF EXISTS `tbl_guru`;
